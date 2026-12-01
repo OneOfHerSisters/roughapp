@@ -84,7 +84,7 @@ export default function MyDataPage() {
         </div>
 
         <div>
-          <Title order={3} mb="xs">My datasets</Title>
+          <Title order={3} mb="xs">My datasets:</Title>
           {myDatasets.length === 0 ? (
             <Text size="sm" c="dimmed">
               No datasets yet. <Anchor component={Link} to="/" size="sm">Upload one</Anchor> or{' '}
