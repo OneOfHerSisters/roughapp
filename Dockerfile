@@ -1,4 +1,3 @@
-# Backend API image (FastAPI + uvicorn).
 FROM python:3.13-slim
 
 # libgomp1 is the OpenMP runtime scikit-learn links against at import time.
@@ -11,12 +10,9 @@ ENV PYTHONUNBUFFERED=1 \
 
 WORKDIR /app
 
-# Install dependencies first so this layer caches across code changes.
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Application code and migration assets (.dockerignore keeps runtime data out,
-# but lets the builtin seed CSVs under data/ through).
 COPY roughapp/ ./roughapp/
 COPY alembic/ ./alembic/
 COPY alembic.ini .
