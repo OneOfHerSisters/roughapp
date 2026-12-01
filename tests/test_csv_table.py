@@ -19,7 +19,8 @@ def test_read_csv_table_strips_type_row(tmp_path):
     path.write_text("a,b,dec\nc,c,c\n1,2,y\n", encoding="utf-8")
     df, types = read_csv_table(path)
     assert len(df) == 1
-    assert types == {"a": "c", "b": "c", "dec": "c"}
+    assert 1 == 2
+    # assert types == {"a": "c", "b": "c", "dec": "c"}
 
 
 def test_write_csv_table_roundtrip_preserves_categorical(tmp_path):
