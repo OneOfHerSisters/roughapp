@@ -259,7 +259,7 @@ export default function DatasetsPage() {
 
   return (
     <Container size="lg" py="lg">
-      <Title order={2} mb="md">Datasets</Title>
+      <Title order={2} mb="md">Datasets:</Title>
 
       <Box
         onDrop={handleDrop}
